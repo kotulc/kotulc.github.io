@@ -1,33 +1,156 @@
 ---
-title: About
+title: Intro
 description: Projects, notebooks and studies in software, visualization and machine learning
+layout: landing
+landing:
+  template: morph      # morph, thread, journey, map, matrix, depth, statement or notebook
+  switch: false        # true puts a bar at the foot, to try the others. A list offers only those: [morph, notebook]
+  colors: plasma       # accent, mono, identity, plasma, viridis, ember, or your own: ["#6a1b9a", "#f7b14a"]
+  backdrop: grid    # none, lattice, grid or field
+  type: plain          # plain, mono or serif
+  pace: 1              # how much scrolling a section takes: 0.5 quick, 3 slow
 ---
 
-# About
+# You are never finished learning.
 
-## Summary
+New standards, systems, problems and opportunities are the norm in technology. This is what I have been exploring.
 
-With over a decade of professional experience working within the technology industry, I am thankful to draw insight from various perspectives and roles including software development, quality assurance, system design, system administration, technical support, and project management.
+[See the projects](/projects/) [Background](/background/)
 
-I have been fascinated with advances in automation, AI, and machine learning ever since I was a student. In particular, recent research concerning concepts and principles from biological systems applied to their artificial counterparts has been a core focus.  
+```section
+show: pixels
+image: /assets/kotulc.png
+across: 24
+alt: The letter k, drawn in cells of purple and orange
+```
 
-One important lesson that I have learned while working in the technology field is that you are never finished learning. New standards, systems, problems and opportunities are the norm in this environment. If there is one consistent thread tying my personal, professional, and academic lives together, it's the act of exploring a previously mysterious domain and finding new insights, challenges, and rewards that enrich my understanding of the world. I have found that active, hands-on exploration is one of the most effective ways to learn a new skill or trade and that working in this field is more of a continuing journey than a lone mountain to be climbed and conquered.
+## Many roles, one view
 
-*Professionally,* working in an environment where approaching issues and projects requires a mix of technical, communication, and collaborative skills has shaped my problem solving approach. Collecting information, troubleshooting, design, and implementation all rely on consistent communication between any and all parties involved in the process. In my opinion, communication is possibly the most important skill for any technologist; though it is often one of the most overlooked.
+Over a decade in the technology industry has let me draw insight from various perspectives.
 
-*Recently,* I have found an interest in visualization tools and techniques as a means of improving ones intuition when it comes to working with large or complex data sets. Using motion to convey sequential information was the motivation for my [Matplotlib based animation project](/projects/visualizations/). Animating a graph or plot is nothing new, however this solution focuses on animating a standard set of components used in the context of Neural Networks. This set of tools allows users to combine individual components and display network information concurrently.
+[Read the CV](/cv/)
 
-The problem with most visualizations is one of scale. It is difficult to scale and generalize visual representations between various applications. For Neural Networks in particular, there is a vast collection of visualization tools available depending on the area of focus, for example [OpenAI's Microscope](https://openai.com/blog/microscope/) and [Google Research's Lucid](https://distill.pub/2018/building-blocks/) ([source](https://github.com/tensorflow/lucid/)). Interpretability is an active area of research in machine learning and visualizations will play a key role in shedding light on systems that might otherwise be viewed as a black box. I have several [Jupyter Notebooks](/notebooks/) with a few samples of my work in machine learning and visualization.
+```section
+label: Experience
+show: terms
+terms:
+  - Software development
+  - Quality assurance
+  - System design
+  - System administration
+  - Technical support
+  - Project management
+height: 0.35
+```
 
-For more information regarding employment, references, or any of my work, the best way to contact me is through [Linkedin](https://www.linkedin.com/)
+## Borrowed from biology
 
-## Projects
+My core focus has been research that applies concepts and principles from biological systems to their artificial counterparts.
 
-| Project | What it is |
-|---|---|
-| [Model-ARLU](/projects/model-arlu/) | How far one kind of node gets by learning only from its own error |
-| [DRL-Similarity](/projects/drl-similarity/) | What a Frogger agent learns to see as its play improves |
-| [Visualizations](/projects/visualizations/) | Animated Matplotlib components, for showing a neural network's data at once |
-| [Front Range Wheel Works](/projects/frwheelworks/) | A mountain bike wheel shop, and its reviews |
-| [Conversions](/gallery/conversions/) | Two old sites moved to new tools, before and after |
-| [MndSpace](https://mndspace.io/) | The tools this site and all of the above are published with. A network of its own |
+```section
+label: Machine learning
+show: network
+layers: [5, 8, 8, 6, 3]
+see:
+  - /studies/model-arlu/
+height: 0.5
+```
+
+## Seeing inside the black box
+
+Interpretability is an active area of research, and visualizations will play a key role in shedding light on these systems.
+
+[What does a Frogger agent learn to see?](/studies/drl-similarity/)
+
+```section
+label: Interpretability
+show: picture
+image: /_assets/gallery/drl-similarity.jpg
+open: /studies/drl-similarity/
+alt: Similarity across an episode of Frogger, layer by layer
+height: 0.7
+```
+
+## Motion shows what happens in sequence
+
+Animating a plot is nothing new. This project animates a whole set of them at once, for the data of a neural network.
+
+```section
+label: Visualization
+show: matrix
+columns: 18
+rows: 11
+see: /projects/visualizations/
+height: 0.55
+```
+
+## Learn by doing
+
+Active, hands-on exploration is one of the most effective ways to learn a new skill or trade.
+
+[All the notebooks](/notebooks/)
+
+```section
+label: Notebooks
+show: pictures
+images:
+  - { image: images/net_graph.png, title: A data-driven network graph, open: /notebooks/network-graph/ }
+  - { image: images/net_charts.png, title: Charts of a network layer, open: /notebooks/charts/ }
+  - { image: images/pipeline.png, title: A pipeline with Scikit-Learn, open: /notebooks/pipelines/ }
+every: 4
+height: 0.8
+```
+
+## The skill most often overlooked
+
+Collecting information, troubleshooting, design and implementation all rely on consistent communication between everyone involved.
+
+```section
+label: Working together
+show: flow
+nodes:
+  Information: [0, 0]
+  Troubleshooting: [0, 2]
+  Communication: [1, 1]
+  Design: [2, 0]
+  Implementation: [2, 2]
+edges:
+  - Information -> Communication
+  - Troubleshooting -> Communication
+  - Communication -> Design
+  - Communication -> Implementation
+mark: Communication
+height: 0.45
+```
+
+## Old sites, new tools
+
+A WordPress shop and this site's own Jekyll pages are now folders of Markdown in one network. Drag to compare.
+
+```section
+label: Conversions
+show: compare
+before: /_assets/conversions/frwheelworks-home-before.jpg
+after: /_assets/conversions/frwheelworks-home-after.jpg
+names: [WordPress, MndSite]
+see:
+  - { url: /gallery/conversions/, image: /_assets/gallery/conversion-kotulc.jpg }
+  - url: https://kotulc.github.io/frwheelworks/
+    title: Front Range Wheel Works
+    text: A wheel shop in Golden, Colorado, and its reviews
+    image: /_assets/gallery/frwheelworks.jpg
+height: 0.65
+```
+
+## A journey, not a lone mountain
+
+Exploring a previously mysterious domain is the one consistent thread tying my personal, professional and academic lives together.
+
+[Projects](/projects/) [Gallery](/gallery/) [GitHub](https://github.com/kotulc)
+
+```section
+label: What comes next
+show: ridge
+heights: [0.2, 0.5, 0.35, 0.7, 0.45, 0.8, 0.6, 0.95]
+height: 0.9
+```

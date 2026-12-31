@@ -1,5 +1,5 @@
 ---
-title: Conversions
+title: Before and after
 folder_title: Conversions
 description: Two old sites moved to MndSite and joined to one network, before and after, and how to do the same with yours
 tags: [conversion]

@@ -1,5 +1,6 @@
 ---
-title: Notebooks
+title: All notebooks
+folder_title: Notebooks
 description: Jupyter notebooks on machine learning and data visualization
 ---
 

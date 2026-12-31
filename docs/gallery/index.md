@@ -13,13 +13,13 @@ layout: landing
   text: How far can one kind of node get by learning only from its own error?
   image: /_assets/gallery/model-arlu.jpg
   open: https://kotulc.github.io/model-arlu/dashboards/cell/
-  learn: /projects/model-arlu/
+  learn: /studies/model-arlu/
   docs: https://kotulc.github.io/model-arlu/
 - title: DRL-Similarity
   text: What does a Frogger agent learn to see as its play improves?
   image: /_assets/gallery/drl-similarity.jpg
   open: https://kotulc.github.io/drl-similarity/episode-similarity/
-  learn: /projects/drl-similarity/
+  learn: /studies/drl-similarity/
   docs: https://kotulc.github.io/drl-similarity/
 - title: Visualizations
   text: Animated Matplotlib dashboards of a neural network as it learns
