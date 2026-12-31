@@ -1,0 +1,16 @@
+# Publishes this site with a search over all of its network. Once a day it looks for what is new on the other sites
+name: Publish
+
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+concurrency: { group: pages, cancel-in-progress: true }
+
+jobs:
+  publish:
+    uses: kotulc/mndspace/.github/workflows/publish.yml@main
+    permissions: { contents: read, pages: write, id-token: write }

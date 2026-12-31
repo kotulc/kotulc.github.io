@@ -1,15 +1,14 @@
 ---
-layout: default
+title: Curriculum Vitae
+description: Skills, projects, employment and education
 ---
 
 # Curriculum Vitae
 
-
 ## Executive summary
 I am an IT professional with over 10 years of industry experience ranging from software development to project management to technical support and user training. I have a passion for problem solving and data; two elements that I have found practically inseparable. Collecting quality information, clear and consistent communication, and learning to ask the right questions are skills that form the foundation of my work.  
 
-*Each of the following categories are ordered by familiarity, from most to least familiar. All remaining sections are ordered by date.*  
-
+*Each of the following categories are ordered by familiarity, from most to least familiar. All remaining sections are ordered by date.*
 
 ## Technologies and skills
 
@@ -37,7 +36,6 @@ Content Management Systems - Wordpress, ServiceNow, Sharepoint
 Deployment - SCCM, Airwatch, Containerization (Docker), VMware  
 Networking - Cisco, Unity (VoIP), CCNA (Expired)  
 
-
 ## Recent projects
 **Self-Organizing Recurrent Networks**  
 Private Repository (more information on request) — 2019 to Present  
@@ -52,13 +50,12 @@ A framework for displaying and animating collections of Matplotlib components.
 Jupyter notebooks focusing on machine learning and data visualizations.   
 
 **Adaptive ML Pipeline**  
-[bitbucket.org/kotulc/pipeline](https://bitbucket.org/kotulc/pipeline/) — 2019  
+2019  
 An automated Machine Learning pipeline built with Scikit-learn.
 
 **Front Range Wheel Works**  
-[frwheelworks.com](https://www.frwheelworks.com/) — 2017  
+[kotulc.github.io/frwheelworks](https://kotulc.github.io/frwheelworks/) — 2017  
 Concept wheel building and storefront site. Wordpress, PHP and Woocommerce. Recently re-built with a simpler blog-style front end and no commerce components.  
-
 
 ## Employment history
 **Technical Support Specialist Sr.**  
@@ -81,10 +78,9 @@ The Ayco Company, L.P.
 *Albany, NY — 2008 to 2009*  
 Updated security for the client-side financial portal; tracked, tested, documented and deployed software updates in a small team setting. ASP.NET and C# Programming experience.   
 
-
 ## Education
 **Rensselaer Polytechnic Institute**  
 3.69 / 4.0 cumulative GPA  
 *Troy, New York — 2006 to 2010*  
 B.S. in Computer Science and Information Technology  
-Concentration in Human-Computer Interaction (dual major)  
+Concentration in Human-Computer Interaction (dual major)
