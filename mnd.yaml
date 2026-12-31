@@ -1,0 +1,18 @@
+# The Kotulc network: this site and the projects it lists, under one search.
+# npm run mnd publish   writes it as files, which GitHub Pages serves
+# npm start             runs it here, at http://localhost:4200
+title: Kotulc
+description: Projects, notebooks and studies in software, visualization and machine learning
+url: https://kotulc.github.io/
+
+home: { at: ., name: kotulc }
+
+# Each folder is used where it is on this machine; elsewhere, the live site is
+projects:
+  - { at: ../frwheelworks, live: https://kotulc.github.io/frwheelworks/, look: own }    # Keeps its own colors
+studies:
+  - https://kotulc.github.io/model-arlu/
+  - https://kotulc.github.io/drl-similarity/
+
+# Files take no requests, so a site joins by a line above
+join: closed

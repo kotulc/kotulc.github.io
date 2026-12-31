@@ -1,0 +1,53 @@
+# Kotulc, the front of its own network (mnd.yaml), built with MndSite
+title: Kotulc
+brand: kotulc.github.io  # In the navbar. The picture and the name are in the profile
+description: Projects, notebooks and studies in software, visualization and machine learning
+icon: /assets/kotulc.png
+repo_url: https://github.com/kotulc
+
+content: ./docs
+output: ./dist
+assets: ./site/assets
+network: https://kotulc.github.io/
+
+nav_order:
+  "": [cv, projects, gallery, notebooks, updates]
+  projects: [model-arlu, drl-similarity, visualizations, frwheelworks]    # Newest first
+  notebooks: [charts, network-graph, pipelines]
+  gallery/conversions: [frwheelworks, kotulc, your-site]
+
+feed:
+  path: /updates/    # Opened by the feed icon: no link of the ribbon leads here
+  include: [updates/]
+  network: true    # What is new on the other sites too
+rss:
+  site_url: https://kotulc.github.io/
+
+# Beside About and CV, which have no other pages to list
+profile:
+  picture: /assets/kotulc.png
+  name: Kotulc
+  text: Software, visualization and machine learning
+  links:
+    - { title: github.com/kotulc, url: "https://github.com/kotulc" }
+  pages: [projects]
+
+display:
+  crumbs: false
+  ribbon:
+    - { title: About, url: / }
+    - { title: CV, url: /cv/ }
+    - { title: Projects, url: /projects/ }
+    - { title: Gallery, url: /gallery/ }
+    - { title: Notebooks, url: /notebooks/ }
+
+# The purple and orange of the k
+theme:
+  default: dark
+  navbar: background
+  footer: background
+  tokens:
+    all: { radius-sm: 1px, radius: 2px, radius-lg: 3px }
+    light: { accent: "#9c2a6b", accent-strong: "#7d1f55" }
+    dark: { accent: "#ee8a8f", accent-strong: "#f6a7ab" }
+footer: Kotulc

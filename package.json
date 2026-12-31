@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "description": "Kotulc's site, and the network of projects behind it",
+  "scripts": {
+    "start": "mnd start",
+    "dev": "mnd dev",
+    "mnd": "mnd"
+  },
+  "dependencies": {
+    "mndspace": "github:kotulc/mndspace"
+  }
+}
