@@ -81,8 +81,8 @@ The stylesheet does the rest: the typeface, the wordmark, and the panel at the l
 ## What changed on purpose
 
 - The panel is a straight block. Its ends were cut at a slant.
+- The panel lists the pages, on every page. The menu across the top is gone.
 - The second panel, with the email address, is gone. The contact page has the form.
-- Each link under the header has its own pages beside it. Every page used to be listed beside every other.
 - The purple is lighter on the dark panel. The old one was hard to read there.
 - The posts' author line is gone. Every post was by the site's own account.
 - The captcha is gone, with the form's plugin.
