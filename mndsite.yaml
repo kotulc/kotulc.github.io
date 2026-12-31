@@ -1,8 +1,9 @@
 # Kotulc, the front of its own network (mnd.yaml), built with MndSite
 title: Kotulc
-brand: kotulc.github.io  # In the navbar. The picture and the name are in the profile
+brand: kotulc.github.io  # In the navbar, after the icon. The name is in the profile
 description: Projects, notebooks and studies in software, visualization and machine learning
-icon: /assets/kotulc.png
+icon: /assets/k.svg
+icon_mono: true
 repo_url: https://github.com/kotulc
 
 content: ./docs
@@ -11,8 +12,9 @@ assets: ./site/assets
 network: https://kotulc.github.io/
 
 nav_order:
-  "": [cv, projects, gallery, notebooks, updates]
-  projects: [model-arlu, drl-similarity, visualizations, frwheelworks]    # Newest first
+  "": [background, gallery, projects, studies, notebooks, cv, updates]
+  projects: [visualizations, frwheelworks]    # Newest first
+  studies: [model-arlu, drl-similarity]
   notebooks: [charts, network-graph, pipelines]
   gallery/conversions: [frwheelworks, kotulc, your-site]
 
@@ -23,23 +25,45 @@ feed:
 rss:
   site_url: https://kotulc.github.io/
 
-# Beside About and CV, which have no other pages to list
+# Beside Background and CV, which have no other pages to list
 profile:
   picture: /assets/kotulc.png
   name: Kotulc
   text: Software, visualization and machine learning
   links:
     - { title: github.com/kotulc, url: "https://github.com/kotulc" }
-  pages: [projects]
+  # The sites that are published, each with its own icon. A new one is a line here
+  groups:
+    - title: Projects
+      url: /projects/
+      links:
+        - { title: MndSpace, url: "https://mndspace.io/", icon: "https://mndspace.io/assets/mnd.svg" }
+        - { title: MndFlow, url: "https://kotulc.github.io/mndflow/", icon: "https://kotulc.github.io/mndflow/assets/mark.svg" }
+        - { title: MndMap, url: "https://kotulc.github.io/mndmap/", icon: "https://kotulc.github.io/mndmap/assets/mark.svg" }
+        - { title: MndSite, url: "https://kotulc.github.io/mndsite/", icon: "https://kotulc.github.io/mndsite/assets/mnd.svg" }
+        - { title: Taggly, url: "https://kotulc.github.io/taggly/" }
+        - { title: Visualizations, url: "/projects/visualizations/", icon: "/assets/k.svg" }
+        - { title: Front Range Wheel Works, url: "https://kotulc.github.io/frwheelworks/", icon: "https://kotulc.github.io/frwheelworks/assets/mark.png" }
+    - title: Studies
+      url: /studies/
+      links:
+        - { title: Model-ARLU, url: "https://kotulc.github.io/model-arlu/", icon: "https://kotulc.github.io/model-arlu/assets/neuron.svg" }
+        - { title: DRL-Similarity, url: "https://kotulc.github.io/drl-similarity/", icon: "https://kotulc.github.io/drl-similarity/assets/frog.svg" }
 
 display:
   crumbs: false
   ribbon:
-    - { title: About, url: / }
-    - { title: CV, url: /cv/ }
-    - { title: Projects, url: /projects/ }
+    - { title: Intro, url: / }
+    - { title: Background, url: /background/ }
     - { title: Gallery, url: /gallery/ }
-    - { title: Notebooks, url: /notebooks/ }
+    # The docs: everything there is to read, in one list. The book in the navbar opens it too
+    - { title: Projects, url: /projects/, pages: [projects, studies, notebooks, gallery/conversions] }
+    - { title: CV, url: /cv/ }
+  navbar:
+    - github
+    - { title: Projects, url: /projects/, icon: docs }
+    - feed
+    - theme
 
 # The purple and orange of the k
 theme:

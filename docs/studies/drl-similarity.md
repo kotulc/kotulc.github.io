@@ -5,6 +5,7 @@ cover:
   url: /_assets/gallery/drl-similarity.jpg
   alt: Line charts of similarity across an episode, above a frame of the game Frogger and a ranked list of scores
 tags: [research, reinforcement-learning]
+moved_from: /projects/drl-similarity/
 ---
 
 # DRL-Similarity

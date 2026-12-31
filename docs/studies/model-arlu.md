@@ -5,6 +5,7 @@ cover:
   url: /_assets/gallery/model-arlu.jpg
   alt: A drawing of a neuron with its weights as a grid of purple and orange squares, beside charts of its weights, error and bias
 tags: [research, local-learning]
+moved_from: /projects/model-arlu/
 ---
 
 # Model-ARLU
