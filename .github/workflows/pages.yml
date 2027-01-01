@@ -12,5 +12,5 @@ concurrency: { group: pages, cancel-in-progress: true }
 
 jobs:
   publish:
-    uses: kotulc/mndspace/.github/workflows/publish.yml@main
+    uses: kotulc/mndhub/.github/workflows/publish.yml@main
     permissions: { contents: read, pages: write, id-token: write }
