@@ -18,10 +18,10 @@ nav_order:
   notebooks: [charts, network-graph, pipelines]
   gallery/conversions: [frwheelworks, kotulc, your-site]
 
-feed:
+posts:
   path: /updates/    # Opened by the feed icon: no link of the ribbon leads here
   include: [updates/]
-  network: true    # What is new on the other sites too
+  network: true    # A Feed of the other sites' posts too
 rss:
   site_url: https://kotulc.github.io/
 
@@ -62,7 +62,7 @@ display:
   navbar:
     - github
     - { title: Projects, url: /projects/, icon: docs }
-    - feed
+    - posts
     - theme
 
 # The purple and orange of the k

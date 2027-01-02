@@ -1,6 +1,7 @@
 ---
 title: Curriculum Vitae
 description: Skills, projects, employment and education
+export: pdf
 ---
 
 # Curriculum Vitae
